@@ -2,6 +2,7 @@
   "name": "zen",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "esbuild src/main.js --bundle --minify --format=esm --target=safari16 --outfile=www/app.js",
