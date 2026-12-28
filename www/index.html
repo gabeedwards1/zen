@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Zen Hole</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="pops"></div>
+<div id="stick"><i></i></div>
+
+<div id="hud" class="hide">
+  <div class="pill"><b id="left">0</b><span>left to enjoy</span><div class="bar"><i id="bar"></i></div></div>
+  <button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.6"/><rect x="14" y="5" width="4" height="14" rx="1.6"/></svg></button>
+</div>
+<div id="size" class="hide"></div>
+<div id="up">Size up!</div>
+<div id="hint" class="hide">Drag anywhere to move. Take all the time you like.</div>
+
+<section id="home">
+  <div class="logo"><span>Zen</span><em>H<i></i>le</em></div>
+  <div class="foot">
+    <p id="where"></p>
+    <button id="play" class="big">Play</button>
+    <button id="levels" class="soft">All levels</button>
+  </div>
+</section>
+
+<section id="menu" class="sheet hide"><div class="card">
+  <h2>Paused</h2><p id="menuInfo"></p>
+  <button class="big" data-do="resume">Keep going</button>
+  <div class="row"><button class="soft" data-do="sound"></button><button class="soft" data-do="buzz"></button></div>
+  <button class="soft" data-do="speed"></button>
+  <button class="soft" data-do="again">Start this level over</button>
+  <button class="soft" data-do="home">Home</button>
+</div></section>
+
+<section id="list" class="sheet hide"><div class="card tall"><h2>Levels</h2><div id="grid"></div><button class="soft" data-do="closeList">Close</button></div></section>
+
+<section id="done" class="sheet hide"><div class="card">
+  <h2>All clear</h2><p id="doneInfo"></p>
+  <button class="big" data-do="next">Next level</button>
+  <button class="soft" data-do="home">Home</button>
+</div></section>
+<div id="wait">Setting the table…</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

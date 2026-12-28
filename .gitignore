@@ -1,0 +1,8 @@
+test/out
+node_modules
+www/app.js
+ios/DerivedData
+.DS_Store
+media
+xcuserdata
+*.log

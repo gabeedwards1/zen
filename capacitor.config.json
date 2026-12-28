@@ -1,0 +1,7 @@
+{
+  "appId": "com.gabeedwards.zenhole",
+  "appName": "Zen Hole",
+  "webDir": "www",
+  "backgroundColor": "#3e2418",
+  "ios": { "contentInset": "never", "scrollEnabled": false }
+}
